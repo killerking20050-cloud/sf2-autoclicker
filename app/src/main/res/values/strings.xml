@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SF2 Eclipse AutoClicker</string>
+    <string name="accessibility_service_label">SF2 Eclipse AutoClicker</string>
+    <string name="accessibility_service_description">Выполняет автоматические нажатия для запуска и завершения боёв в Shadow Fight 2 Eclipse.</string>
+</resources>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="#DD1A1C24"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tvDragHandle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:paddingStart="4dp"
+        android:paddingEnd="8dp"
+        android:text="⋮⋮"
+        android:textColor="#AAAAAA"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnFloatPlayPause"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:minWidth="48dp"
+        android:backgroundTint="@color/accent_green"
+        android:text="▶"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnFloatTargets"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginStart="6dp"
+        android:minWidth="48dp"
+        android:backgroundTint="@color/accent_amber"
+        android:text="🎯"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <Button
+        android:id="@+id/btnFloatClose"
+        android:layout_width="wrap_content"
+        android:layout_height="40dp"
+        android:layout_marginStart="6dp"
+        android:minWidth="44dp"
+        android:backgroundTint="@color/accent_red"
+        android:text="✕"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+</LinearLayout>
